@@ -3,13 +3,13 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Your
+first_name: Wenqi
 middle_name:
-last_name: Name
+last_name: XU
 contact_note: >
-  Update this with your preferred contact line.
+  xu18530173250@163.com
 description: >
-  A personal website built with al-folio.
+  Wenqi XU's personal homepage.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>.
   Hosted by <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
