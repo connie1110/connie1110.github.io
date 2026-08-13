@@ -15,7 +15,7 @@ description: Wenqi XU personal homepage
     <p>
       <a href="mailto:xu18530173250@163.com">xu18530173250@163.com</a><br>
       (+86) 18530173250<br>
-      GitHub: Vachel-v7
+      Website: <a href="https://connie1110.github.io/">connie1110.github.io</a>
     </p>
     <p>
       Master of Nursing graduate with research experience in nephrology nursing,
